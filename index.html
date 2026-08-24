@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoFest '26 — Side Events</title>
+<meta name="description" content="Eventos con cupos limitados y registro previo en el marco de GoFest '26, Bogotá, 26–28 de agosto de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="gf-header">
+    <span id="gf-header-logo"></span>
+    <span class="gf-header__date">Bogotá · 26–28 agosto 2026</span>
+  </header>
+
+  <section class="gf-hero">
+    <p class="gf-hero__overline">Side events</p>
+    <h1 class="gf-hero__title">Eventos con cupos limitados y registro previo</h1>
+    <p class="gf-hero__lead">GOFEST se construye en alianza con el ecosistema. Aquí encontrarás los eventos organizados por nuestros, en el marco del festival. Filtra por día y perfil según tus intereses e inscríbete previamente. Si cuentas con un cupo, te contactaremos para confirmar tu participación, compartirte la ubicación específica y agendar tu asistencia.</p>
+  </section>
+
+  <section class="gf-filters">
+    <div>
+      <p class="gf-filters__label">Día</p>
+      <div class="gf-chips" id="gf-chips"></div>
+    </div>
+    <p class="gf-result" id="gf-result"></p>
+  </section>
+
+  <section class="gf-grid" id="gf-grid"></section>
+
+  <p class="gf-empty" id="gf-empty" hidden>No hay eventos para este día.</p>
+
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

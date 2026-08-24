@@ -1,0 +1,44 @@
+/* GoFest Design System — tokens (color, typography, spacing)
+   Ported from the GoFest Design System project (c78e27cb-2ade-4c3d-86f7-9314a4a62d29). */
+
+:root {
+  /* ---- Base / logo colors ---- */
+  --gf-habano: #F5F3DD;
+  --gf-negro: #000000;
+  --gf-blanco: #FFFFFF;
+
+  /* ---- Principal palette ---- */
+  --gf-amarillo: #FFDA74;
+  --gf-lima: #E1FC8F;
+  --gf-menta: #89F88E;
+  --gf-coral: #FF7C82;
+  --gf-celeste: #80DFE9;
+  --gf-lila: #BDA1FF;
+  --gf-rosado: #FF9CDD;
+
+  /* ---- Endorser (Cámara de Comercio de Bogotá) ---- */
+  --gf-ccb-rojo: #E4032E;
+
+  /* ---- Neutral ramp ---- */
+  --gf-gray-200: #E4E2CE;
+
+  /* ---- Signature multicolor gradient (Habano anchored) ---- */
+  --gf-gradient: linear-gradient(
+    100deg,
+    var(--gf-amarillo) 0%,
+    var(--gf-habano) 26%,
+    var(--gf-rosado) 50%,
+    var(--gf-celeste) 74%,
+    var(--gf-menta) 100%
+  );
+
+  /* ---- Typography ---- */
+  --font-sans: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 160ms;
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+}
