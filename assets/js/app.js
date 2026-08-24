@@ -2,15 +2,10 @@
 // Ported from the design_handoff_gofest_side_events prototype logic (support.js runtime NOT ported).
 
 const RAW = [
-  ["EWA Capital Portfolio & Corporate Connect", "Miércoles, 26 de agosto", "2:15 p.m. - 3:15 p.m.", "EWA Capital", "Networking", "Corporativo; Founder", "https://luma.com/gp7211od", null, ["var(--gf-coral)", "lima", "var(--gf-lima)"]],
-  ["Hablemos de cultura (sin filtros)", "Miércoles, 26 de agosto", "3:55 p.m. - 4:50 p.m.", "Felipe Novoa - Host del podcast UNFUCKABLE", "Charla", "Corporativo", "https://luma.com/niffuim6", "assets/eventos/hablemos-cultura.png"],
-  ["AI Sales Mastermind by DAPTA", "Jueves, 27 de agosto", "8:30 a.m. - 9:30 a.m.", "DAPTA", "Mastermind", "Corporativo; Founder; Líderes del ecosistema", "https://luma.com/0mvtfrrv", "assets/eventos/ai-sales-mastermind.png"],
-  ["Café con IA by Oracle", "Jueves, 27 de agosto", "10:15 a.m. - 11:15 a.m.", "Oracle", "Café", "Corporativo; Founder", "https://luma.com/th3qj4a6", null],
-  ["Colombia IA Pulse ", "Jueves, 27 de agosto", "10:30 a.m. - 12:00 p.m.", "Endeavor y Xertica", "Brunch", "Corporativo; Founder", "https://luma.com/0ma6h2vn", null],
+  ["Welcoming Brunch", "Miércoles, 26 de agosto", "9:30 a.m. - 11:00 a.m.", "Gofest", "Brunch", "Corporativo; Founder; Inversionista; Líderes del ecosistema", "https://luma.com/phixelqn", "assets/eventos/welcoming-brunch.png"],
+  ["Gofest After Hours by Due Legal", "Miércoles, 26 de agosto", "7:30 p.m. - 12:00 a.m.", "Due Legal", "Networking", "Corporativo; Founder; Inversionista; Líderes del ecosistema", "#", "assets/eventos/after-hours.avif"],
   ["Gofest Women", "Jueves, 27 de agosto", "3:00 p.m. - 7:00 p.m.", "Gofest", "Encuentro", "Líderes del ecosistema", "https://luma.com/53cmmb7a", null],
-  ["Invirtiendo en la oportunidad de Embedded Fintech en América Latina", "Jueves, 27 de agosto", "3:00 p.m. - 4:00 p.m.", "Alaya Capital", "Panel", "Corporativo; Inversionista", "https://luma.com/vfmnbgdf", null],
-  ["Brunch: Ask a CEO & Speedy Connection", "Viernes, 28 de agosto", "8:30 a.m. - 10:30 a.m.", "Andi & Brenda Belmares", "Brunch", "Corporativo; Founder", "https://luma.com/9chfv6o0", null],
-  ["Diseño de Futuros & Presentación modelo Residencia Corporativa Campus 2600", "Viernes, 28 de agosto", "11:30 a.m. - 1:00 p.m.", "360 Trends Lab & Empathy / Campus 2600", "Lunch", "Corporativo", "https://luma.com/o3dbcmqv", null]
+  ["Brunch: Ask a CEO & Speedy Connection", "Viernes, 28 de agosto", "8:30 a.m. - 10:30 a.m.", "Andi & Brenda Belmares", "Brunch", "Corporativo; Founder", "https://luma.com/9chfv6o0", null, ["var(--gf-lila)", "lima", "var(--gf-lima)"]]
 ];
 
 const ART = [
@@ -45,6 +40,7 @@ function buildEvents() {
       tipo: TIPO_REMAP[r[4]] || r[4],
       publicos: r[5].split(";").map(s => s.trim()).filter(Boolean),
       link: r[6],
+      hasLink: r[6] !== "#",
       img: r[7],
       hasImg: !!r[7],
       bg: art[0],
@@ -142,7 +138,9 @@ function cardHtml(ev) {
           <p class="gf-card__time">${ev.time}</p>
         </div>
         <div class="gf-card__badges">${badgeHtml(escapeHtml(ev.tipo))}</div>
-        <a class="gf-cta" href="${ev.link}" target="_blank" rel="noopener">Inscribirme</a>
+        ${ev.hasLink
+          ? `<a class="gf-cta" href="${ev.link}" target="_blank" rel="noopener">Inscribirme</a>`
+          : `<span class="gf-cta gf-cta--pending">Inscripción próximamente</span>`}
       </div>
     </article>`;
 }

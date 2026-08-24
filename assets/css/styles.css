@@ -270,6 +270,16 @@ a:hover { color: var(--gf-negro); }
 .gf-cta:hover { filter: brightness(1.12); }
 .gf-cta:active { transform: scale(.97); }
 
+.gf-cta--pending {
+  padding: 12px 29px;
+  background: transparent;
+  color: rgba(0, 0, 0, .55);
+  border: 1px solid rgba(0, 0, 0, .45);
+  cursor: default;
+}
+.gf-cta--pending:hover { filter: none; }
+.gf-cta--pending:active { transform: none; }
+
 /* ---------- Badge ---------- */
 .gf-badge {
   display: inline-flex;
