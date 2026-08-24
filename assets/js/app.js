@@ -5,7 +5,8 @@ const RAW = [
   ["Welcoming Brunch", "Miércoles, 26 de agosto", "9:30 a.m. - 11:00 a.m.", "Gofest", "Brunch", "Corporativo; Founder; Inversionista; Líderes del ecosistema", "https://luma.com/phixelqn", "assets/eventos/welcoming-brunch.png"],
   ["Gofest After Hours by Due Legal", "Miércoles, 26 de agosto", "7:30 p.m. - 12:00 a.m.", "Due Legal", "Networking", "Corporativo; Founder; Inversionista; Líderes del ecosistema", "https://luma.com/9mkedopj", "assets/eventos/after-hours.avif"],
   ["Gofest Women", "Jueves, 27 de agosto", "3:00 p.m. - 7:00 p.m.", "Gofest", "Encuentro", "Líderes del ecosistema", "https://luma.com/53cmmb7a", null],
-  ["Brunch: Ask a CEO & Speedy Connection", "Viernes, 28 de agosto", "8:30 a.m. - 10:30 a.m.", "Andi & Brenda Belmares", "Brunch", "Corporativo; Founder", "https://luma.com/9chfv6o0", null, ["var(--gf-lila)", "lima", "var(--gf-lima)"]]
+  ["Brunch: Ask a CEO & Speedy Connection", "Viernes, 28 de agosto", "8:30 a.m. - 10:30 a.m.", "Andi & Brenda Belmares", "Brunch", "Corporativo; Founder", "https://luma.com/9chfv6o0", null, ["var(--gf-lila)", "lima", "var(--gf-lima)"]],
+  ["Diseño de Futuros & Presentación modelo Residencia Corporativa", "Viernes, 28 de agosto", "11:30 a.m. - 1:00 p.m.", "360 Trends Lab & Empathy / Campus 2600", "Lunch", "Corporativo", "https://luma.com/o3dbcmqv", "assets/eventos/diseno-futuros.jpeg"]
 ];
 
 const ART = [
